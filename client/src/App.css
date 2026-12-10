@@ -1,0 +1,33 @@
+.hub-main {
+  flex: 1;
+  padding-bottom: 2rem;
+}
+
+.action-error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding: 0.8rem 1.1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-red-subtle);
+  border: 1px solid rgba(214, 69, 48, 0.45);
+  color: #FFB4A8;
+  font-size: 0.9rem;
+}
+
+.dismiss-error-btn {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 180, 168, 0.35);
+  color: #FFB4A8;
+}
+
+.dismiss-error-btn:hover {
+  background-color: rgba(214, 69, 48, 0.25);
+}

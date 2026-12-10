@@ -1,0 +1,13 @@
+.post-stub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 420px) {
+  .post-stub-grid {
+    grid-template-columns: 1fr;
+  }
+}
